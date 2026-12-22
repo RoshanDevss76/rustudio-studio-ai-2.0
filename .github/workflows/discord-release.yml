@@ -1,0 +1,56 @@
+name: Discord release announcement
+
+on:
+  release:
+    types: [published]
+
+permissions: {}
+
+jobs:
+  announce:
+    name: Announce release in Discord
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build and send Discord embed
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          RELEASE_EVENT: ${{ github.event_path }}
+        run: |
+          test -n "$DISCORD_WEBHOOK_URL"
+          payload="$(python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          event = json.loads(Path(os.environ["RELEASE_EVENT"]).read_text())
+          release = event["release"]
+          name = release.get("name") or release["tag_name"]
+          body = release.get("body") or "Nueva versión disponible."
+          if len(body) > 1800:
+              body = body[:1797] + "..."
+          assets = release.get("assets", [])
+          asset_lines = "\\n".join(f"[Descargar {asset['name']}]({asset['browser_download_url']})" for asset in assets[:6])
+          description = f"{body}\\n\\n{asset_lines}" if asset_lines else body
+          payload = {
+              "username": "Rustudio Releases",
+              "avatar_url": "https://rustudiohub-exjtrozv.manus.space/assets/images/rustudio-icon.png",
+              "content": "Nueva actualización de RUSTUDIO STUDIO AI 2.0 disponible.",
+              "embeds": [{
+                  "title": f"🚀 {name}",
+                  "url": release["html_url"],
+                  "description": description,
+                  "color": 3009764,
+                  "fields": [
+                      {"name": "Versión", "value": release["tag_name"], "inline": True},
+                      {"name": "Publicado por", "value": release["author"]["login"], "inline": True},
+                  ],
+                  "footer": {"text": "RUSTUDIO STUDIO AI 2.0 · Releases oficiales"},
+              }],
+          }
+          print(json.dumps(payload, ensure_ascii=False))
+          PY
+          )"
+          curl --fail-with-body --silent --show-error \
+            -H 'Content-Type: application/json' \
+            --data "$payload" \
+            "$DISCORD_WEBHOOK_URL"

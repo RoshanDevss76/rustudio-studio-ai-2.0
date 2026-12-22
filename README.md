@@ -247,3 +247,7 @@ Los APK de esta edición están firmados con un keystore de depuración local. N
 - Discord oficial: <https://discord.gg/FG4CPX653T>
 
 Los roles son atribuciones internas de Rustudio y no representan una verificación de propiedad por Roblox.
+
+## Avisos automáticos en Discord
+
+Las nuevas Releases publicadas en GitHub se anuncian automáticamente en el canal configurado de Discord mediante GitHub Actions. El workflow usa un secreto llamado `DISCORD_WEBHOOK_URL`; la URL no está incluida en el repositorio. Los mensajes usan el nombre **Rustudio Releases**, el icono oficial de la web y un embed con versión, cambios y enlaces de descarga.
