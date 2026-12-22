@@ -46,7 +46,7 @@ jobs:
           payload = {
               "username": "Rustudio Releases",
               "avatar_url": "https://rustudiohub-exjtrozv.manus.space/assets/images/rustudio-icon.png",
-              "content": "Nueva actualización de RUSTUDIO STUDIO AI 2.0 disponible.",
+              "content": "Nueva actualización de RUSTUDIO AURORA 2.1 disponible.",
               "embeds": [{
                   "title": f"🚀 {name}",
                   "url": release["html_url"],
@@ -56,7 +56,7 @@ jobs:
                       {"name": "Versión", "value": release["tag_name"], "inline": True},
                       {"name": "Publicado por", "value": release["author"]["login"], "inline": True},
                   ],
-                  "footer": {"text": "RUSTUDIO STUDIO AI 2.0 · Releases oficiales"},
+                  "footer": {"text": "RUSTUDIO AURORA 2.1 · Releases oficiales"},
               }],
           }
           print(json.dumps(payload, ensure_ascii=False))

@@ -1,4 +1,4 @@
-//! Identidad pública y enlaces oficiales de RUSTUDIO STUDIO AI 2.0.
+//! Identidad pública y enlaces oficiales de RUSTUDIO AURORA 2.1.
 //!
 //! Este módulo contiene únicamente metadatos verificables del proyecto. Los roles
 //! son atribuciones internas de Rustudio; no representan una verificación de
@@ -30,7 +30,7 @@ impl TeamMember {
     }
 }
 
-pub const APP_NAME: &str = "RUSTUDIO STUDIO AI 2.0";
+pub const APP_NAME: &str = "RUSTUDIO AURORA 2.1";
 pub const DISCORD_INVITE: &str = "https://discord.gg/FG4CPX653T";
 pub const ROBLOX_USERS_LOOKUP_SOURCE: &str = "https://users.roblox.com/v1/usernames/users";
 pub const ROBLOX_THUMBNAILS_SOURCE: &str = "https://thumbnails.roblox.com/v1/users/avatar-headshot";

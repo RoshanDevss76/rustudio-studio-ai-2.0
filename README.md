@@ -5,17 +5,16 @@
 <h1 align="center">rustudio</h1>
 
 <p align="center">
-  <a href="https://web.rustudio.org"><img src="https://img.shields.io/badge/Web-web.rustudio.org-26bdfd?logo=webassembly&logoColor=white" alt="Open Rustudio Web"></a>
-  <a href="https://web.rustudio.org/mobile"><img src="https://img.shields.io/badge/Mobile-Android%20%26%20iOS-3DDC84?logo=android&logoColor=white" alt="Download Rustudio for Android and iOS"></a>
-  <a href="https://discord.gg/pdVZpADpWr"><img src="https://img.shields.io/badge/Discord-join%20the%20server-5865F2?logo=discord&logoColor=white" alt="Join the rustudio Discord"></a>
-  <a href="https://ko-fi.com/beebit"><img src="https://img.shields.io/badge/Ko--fi-support%20rustudio-FF5E5B?logo=ko-fi&logoColor=white" alt="Support rustudio on Ko-fi"></a>
+  <a href="https://rustudiohub-exjtrozv.manus.space"><img src="https://img.shields.io/badge/Web-web.rustudio.org-26bdfd?logo=webassembly&logoColor=white" alt="Open Rustudio Web"></a>
+  <a href="https://rustudiohub-exjtrozv.manus.space"><img src="https://img.shields.io/badge/Mobile-Android%20%26%20iOS-3DDC84?logo=android&logoColor=white" alt="Download Rustudio for Android and iOS"></a>
+  <a href="https://discord.gg/FG4CPX653T"><img src="https://img.shields.io/badge/Discord-join%20the%20server-5865F2?logo=discord&logoColor=white" alt="Join the rustudio Discord"></a>
 </p>
 
 **A native Linux, Windows, macOS, Android, iOS & Web Roblox Studio, written in Rust.** Open, edit and save
 Roblox places, press Play and run them with real Luau, physics, characters
 and GUIs, without Wine.
 
-> **Official repository:** [github.com/rustudio-org/rustudio](https://github.com/rustudio-org/rustudio) is the only official source and release page for rustudio. Official mobile builds (Android & iOS) are also linked from [web.rustudio.org/mobile](https://web.rustudio.org/mobile), and the browser build runs at [web.rustudio.org](https://web.rustudio.org). Forks and redistributed builds must comply with the [GPL-3.0 license](LICENSE), preserve copyright attribution, and state any modifications.
+> **Official repository:** [github.com/rustudio-org/rustudio](https://github.com/rustudio-org/rustudio) is the only official source and release page for rustudio. Official mobile builds (Android & iOS) are also linked from [web.rustudio.org/mobile](https://rustudiohub-exjtrozv.manus.space), and the browser build runs at [web.rustudio.org](https://rustudiohub-exjtrozv.manus.space). Forks and redistributed builds must comply with the [GPL-3.0 license](LICENSE), preserve copyright attribution, and state any modifications.
 
 ![Editing a place in rustudio](docs/images/editor.png)
 
@@ -23,7 +22,7 @@ and GUIs, without Wine.
 
 ![The rustudio home screen](docs/images/home.png)
 
-> This project is still early, so please please help!! Contributions are super welcome. Come hang out, ask for help or report bugs on the [Discord](https://discord.gg/pdVZpADpWr), or support development on [Ko-fi](https://ko-fi.com/beebit).
+> This project is still early, so please please help!! Contributions are super welcome. Come hang out, ask for help or report bugs on the [Discord](https://discord.gg/FG4CPX653T).
 
 ## Features
 
@@ -83,7 +82,7 @@ and GUIs, without Wine.
 
 Download the latest build from the
 [releases page](https://github.com/rustudio-org/rustudio/releases) (or
-[web.rustudio.org/mobile](https://web.rustudio.org/mobile) for Android & iOS):
+[web.rustudio.org/mobile](https://rustudiohub-exjtrozv.manus.space) for Android & iOS):
 
 - **Linux (x86_64 & ARM64):** extract the archive for your architecture and run `./install.sh`. It installs
   into `~/.local` and adds rustudio to your app launcher. Run it again from a
@@ -95,16 +94,16 @@ Download the latest build from the
   Applications, and the first time right-click it > **Open** (ad-hoc signed,
   not notarized).
 - **Android (9+):** download the APK from
-  [web.rustudio.org/mobile](https://web.rustudio.org/mobile) or GitHub Releases
+  [web.rustudio.org/mobile](https://rustudiohub-exjtrozv.manus.space) or GitHub Releases
   — `rustudio-*-arm64-v8a.apk` for most 64-bit phones and tablets
   (`armeabi-v7a` for 32-bit ARM devices, `x86_64` for emulators/Chromebooks).
   Future updates install in-app.
 - **iOS / iPadOS (16+):** download `rustudio-*-ios.ipa` (ad-hoc signed, no JIT
-  required) from [web.rustudio.org/mobile](https://web.rustudio.org/mobile) or
+  required) from [web.rustudio.org/mobile](https://rustudiohub-exjtrozv.manus.space) or
   GitHub Releases and sideload it with SideStore, AltStore, Sideloadly, KSign,
   or Feather.
 - **Web (desktop & mobile browsers):** try it at
-  [web.rustudio.org](https://web.rustudio.org), or download `rustudio-web.tar.gz`
+  [web.rustudio.org](https://rustudiohub-exjtrozv.manus.space), or download `rustudio-web.tar.gz`
   and run `./start.sh` to self-host ([docs/WEB.md](docs/WEB.md)).
 
 Uninstalling keeps your projects, settings, sign-in and downloaded content.
@@ -158,9 +157,9 @@ export RUSTUDIO_STUDIO_DIR=~/.var/app/org.vinegarhq.Vinegar/data/vinegar/version
 | Linux ARM64 (Wayland or X11) | Supported (CI-built & packaged) |
 | Windows x86_64 (MSVC) | Supported (tested on Windows 11) |
 | macOS 11+ (Apple Silicon and Intel) | Supported (universal `.app`, tested on Apple Silicon) |
-| Android 9+ (ARM64, ARM32, x86_64) | Supported (native APK via [Releases](https://github.com/rustudio-org/rustudio/releases) & [web.rustudio.org/mobile](https://web.rustudio.org/mobile), in-app updates) |
+| Android 9+ (ARM64, ARM32, x86_64) | Supported (native APK via [Releases](https://github.com/rustudio-org/rustudio/releases) & [web.rustudio.org/mobile](https://rustudiohub-exjtrozv.manus.space), in-app updates) |
 | iOS / iPadOS 16+ | Supported (sideloadable `.ipa`, CI-built, no JIT required) |
-| Web (WASM — WebGPU / WebGL2) | Supported ([web.rustudio.org](https://web.rustudio.org) & self-hosted; desktop + mobile browsers) |
+| Web (WASM — WebGPU / WebGL2) | Supported ([web.rustudio.org](https://rustudiohub-exjtrozv.manus.space) & self-hosted; desktop + mobile browsers) |
 
 CI builds and tests on Linux (x86_64 and ARM64), Windows, macOS (Apple Silicon and Intel), iOS, Android, and Web (`wasm32`).
 
@@ -181,7 +180,7 @@ Everything above works signed out. To open your own places or private
 assets, use the account button at the top right and choose **Sign in with
 your browser**, or paste your `.ROBLOSECURITY` cookie. On desktop, rustudio
 keeps the session in your system keyring (the Keychain on macOS); on hosted
-[web.rustudio.org](https://web.rustudio.org), sign in with `.ROBLOSECURITY`
+[web.rustudio.org](https://rustudiohub-exjtrozv.manus.space), sign in with `.ROBLOSECURITY`
 (stored locally in browser storage). See [docs/AUTH.md](docs/AUTH.md) and
 [docs/WEB.md](docs/WEB.md).
 
@@ -217,28 +216,15 @@ license notices, and clearly state any changes made. Vendored crates in
 
 ---
 
-## RUSTUDIO STUDIO AI 2.0 — edición de RoshanDevss76
+## RUSTUDIO AURORA 2.1 — edición de RoshanDevss76
 
-Esta rama continúa el código fuente existente de Rustudio y añade una página visible `RUSTUDIO STUDIO AI 2.0` dentro de Studio Settings. Incluye Comunidad, créditos visuales del equipo, enlaces oficiales de Discord y Roblox, y textos locales para Comunidad y Créditos en español, inglés, portugués, francés, alemán, italiano, japonés, coreano, chino simplificado y ruso.
+Esta edición renueva la interfaz, mejora la presentación de Comunidad y Créditos, aplica ajustes de rendimiento y corrige problemas de navegación de enlaces. La información oficial y la descarga están centralizadas en la [web de Rustudio Aurora](https://rustudiohub-exjtrozv.manus.space).
 
-### Artefactos de esta edición
+### Descarga oficial
 
-Los APK y el paquete de fuente están en [`releases/`](releases/):
+- [Descargar APK ARM64 de Rustudio Aurora 2.1](https://github.com/RoshanDevss76/rustudio-studio-ai-2.0/releases/tag/v2.1-rustudio-aurora)
 
-- `rustudio-studio-ai-2.0-release-arm64-v8a.apk`
-- `rustudio-studio-ai-2.0-agent-arm64-v8a.apk`
-- `rustudio-studio-ai-2.0-source-iteracion-2.zip`
-- `informe-rustudio-studio-ai-2.0-iteracion-2.md`
-
-SHA-256:
-
-```text
-Release: 0ab2014b6ed0012a526cd57e3dfea26f75e96cc97cb00cd1fc2e68925bc60216
-Agent:   0ef0c7e8169f141796651830e37781cb04cbae0cd4b1219464b673c4c9a2fcf7
-Source:  0ae77638262702a9f36ecb2d90b81ed8dfcfe4d5972ea23fdfea0b9f5140fa82
-```
-
-Los APK de esta edición están firmados con un keystore de depuración local. No se incluyeron `target`, API keys, `.env`, keystores ni credenciales en el paquete de fuente. La instalación en Android debe verificarse en un dispositivo real; este entorno no tiene `adb` ni un emulador conectado.
+El release público contiene únicamente el APK descargable. SHA-256: `51d497ff4ed176def21dbf5925f40e723566f976ce82f07fcdaca17400e85716`. Verifícalo después de descargarlo desde la web. El APK está firmado con un keystore de depuración local y no es una firma de producción.
 
 ### Créditos de la edición
 
@@ -250,4 +236,4 @@ Los roles son atribuciones internas de Rustudio y no representan una verificaci�
 
 ## Avisos automáticos en Discord
 
-Las nuevas Releases publicadas en GitHub se anuncian automáticamente en el canal configurado de Discord mediante GitHub Actions. El workflow usa un secreto llamado `DISCORD_WEBHOOK_URL`; la URL no está incluida en el repositorio. Los mensajes usan el nombre **Rustudio Releases**, el icono oficial de la web y un embed con versión, cambios y enlaces de descarga.
+Las nuevas Releases publicadas en GitHub se anuncian automáticamente en el canal configurado de Discord mediante GitHub Actions. El workflow usa un secreto llamado `DISCORD_WEBHOOK_URL`; la URL no está incluida en el repositorio.

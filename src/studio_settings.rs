@@ -158,7 +158,7 @@ pub const RUSTUDIO_PAGE: usize = PAGES.len();
 const RUSTUDIO_PAGE_NAME: &str = "rustudio";
 
 fn page_name(i: usize) -> &'static str {
-    PAGES.get(i).copied().unwrap_or("RUSTUDIO STUDIO AI 2.0")
+    PAGES.get(i).copied().unwrap_or("RUSTUDIO AURORA 2.1")
 }
 
 #[derive(Clone, Debug, PartialEq)]
@@ -1037,7 +1037,7 @@ impl Dialog {
             || o.cat.to_lowercase().contains(&q)
             || o.label.to_lowercase().contains(&q)
             || RUSTUDIO_PAGE_NAME.contains(&q)
-            || "rustudio studio ai 2.0 identidad créditos creditos comunidad discord equipo perfiles roblox".contains(&q)
+            || "rustudio aurora 2.1 identidad créditos creditos comunidad discord equipo perfiles roblox".contains(&q)
     }
 
     pub fn ui(&mut self, ctx: &egui::Context) {
@@ -2438,6 +2438,7 @@ impl Dialog {
         let mut open_url: Option<&'static str> = None;
         let outer = egui::Frame::new()
             .fill(c::row())
+            .corner_radius(12.0)
             .inner_margin(egui::Margin {
                 left: 18,
                 right: 14,
@@ -2463,10 +2464,25 @@ impl Dialog {
                             .color(c::text_dim()),
                     );
                 });
+                ui.with_layout(egui::Layout::right_to_left(egui::Align::TOP), |ui| {
+                    egui::Frame::new()
+                        .fill(c::list_sel().gamma_multiply(0.24))
+                        .corner_radius(8.0)
+                        .inner_margin(egui::Margin::symmetric(9, 5))
+                        .show(ui, |ui| {
+                            ui.label(
+                                egui::RichText::new("AURORA 2.1")
+                                    .strong()
+                                    .size(10.0)
+                                    .color(c::text()),
+                            );
+                        });
+                });
             });
 
             egui::Frame::group(ui.style())
                 .fill(c::list_sel().gamma_multiply(0.12))
+                .corner_radius(10.0)
                 .inner_margin(12.0)
                 .show(ui, |ui| {
                     ui.label(
@@ -2485,20 +2501,26 @@ impl Dialog {
                     }
                 });
 
-            ui.horizontal(|ui| {
+            ui.horizontal_wrapped(|ui| {
                 ui.label(
                     egui::RichText::new(copy.credits)
                         .strong()
                         .size(14.0)
                         .color(c::text()),
                 );
-                ui.separator();
                 ui.label(
-                    egui::RichText::new("RUSTUDIO TEAM")
+                    egui::RichText::new("· RUSTUDIO AURORA")
                         .size(DESC_FONT)
                         .color(c::text_dim()),
                 );
             });
+            ui.label(
+                egui::RichText::new(
+                    "Personas, roles y perfiles oficiales del equipo de esta edición.",
+                )
+                .size(DESC_FONT)
+                .color(c::text_dim()),
+            );
             for (index, member) in TEAM.iter().enumerate() {
                 let card_fill = if index % 2 == 0 {
                     c::row_hover()
@@ -2507,7 +2529,8 @@ impl Dialog {
                 };
                 egui::Frame::group(ui.style())
                     .fill(card_fill)
-                    .inner_margin(10.0)
+                    .corner_radius(10.0)
+                    .inner_margin(12.0)
                     .show(ui, |ui| {
                         ui.horizontal(|ui| {
                             let (avatar_rect, _) =
@@ -2583,7 +2606,9 @@ impl Dialog {
             );
         });
         if let Some(url) = open_url {
+            #[cfg(target_os = "android")]
             crate::android_bridge::open_url(url);
+            #[cfg(not(target_os = "android"))]
             ui.ctx().open_url(egui::OpenUrl::new_tab(url));
         }
     }
