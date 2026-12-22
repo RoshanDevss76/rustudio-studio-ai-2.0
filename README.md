@@ -5,7 +5,7 @@
 <h1 align="center">rustudio</h1>
 
 <p align="center">
-  <a href="https://rustudiohub-exjtrozv.manus.space"><img src="https://img.shields.io/badge/Web-web.rustudio.org-26bdfd?logo=webassembly&logoColor=white" alt="Open Rustudio Web"></a>
+  <a href="https://rustudiohub-exjtrozv.manus.space"><img src="https://img.shields.io/badge/Web-rustudiohub-exjtrozv.manus.space-26bdfd?logo=webassembly&logoColor=white" alt="Open Rustudio Web"></a>
   <a href="https://rustudiohub-exjtrozv.manus.space"><img src="https://img.shields.io/badge/Mobile-Android%20%26%20iOS-3DDC84?logo=android&logoColor=white" alt="Download Rustudio for Android and iOS"></a>
   <a href="https://discord.gg/FG4CPX653T"><img src="https://img.shields.io/badge/Discord-join%20the%20server-5865F2?logo=discord&logoColor=white" alt="Join the rustudio Discord"></a>
 </p>
@@ -14,7 +14,7 @@
 Roblox places, press Play and run them with real Luau, physics, characters
 and GUIs, without Wine.
 
-> **Official repository:** [github.com/rustudio-org/rustudio](https://github.com/rustudio-org/rustudio) is the only official source and release page for rustudio. Official mobile builds (Android & iOS) are also linked from [web.rustudio.org/mobile](https://rustudiohub-exjtrozv.manus.space), and the browser build runs at [web.rustudio.org](https://rustudiohub-exjtrozv.manus.space). Forks and redistributed builds must comply with the [GPL-3.0 license](LICENSE), preserve copyright attribution, and state any modifications.
+> **Official repository:** [github.com/rustudio-org/rustudio](https://github.com/rustudio-org/rustudio) is the only official source and release page for rustudio. Official mobile builds (Android & iOS) are also linked from [rustudiohub-exjtrozv.manus.space](https://rustudiohub-exjtrozv.manus.space), and the browser build runs at [rustudiohub-exjtrozv.manus.space](https://rustudiohub-exjtrozv.manus.space). Forks and redistributed builds must comply with the [GPL-3.0 license](LICENSE), preserve copyright attribution, and state any modifications.
 
 ![Editing a place in rustudio](docs/images/editor.png)
 
@@ -82,7 +82,7 @@ and GUIs, without Wine.
 
 Download the latest build from the
 [releases page](https://github.com/rustudio-org/rustudio/releases) (or
-[web.rustudio.org/mobile](https://rustudiohub-exjtrozv.manus.space) for Android & iOS):
+[rustudiohub-exjtrozv.manus.space](https://rustudiohub-exjtrozv.manus.space) for Android & iOS):
 
 - **Linux (x86_64 & ARM64):** extract the archive for your architecture and run `./install.sh`. It installs
   into `~/.local` and adds rustudio to your app launcher. Run it again from a
@@ -94,16 +94,16 @@ Download the latest build from the
   Applications, and the first time right-click it > **Open** (ad-hoc signed,
   not notarized).
 - **Android (9+):** download the APK from
-  [web.rustudio.org/mobile](https://rustudiohub-exjtrozv.manus.space) or GitHub Releases
+  [rustudiohub-exjtrozv.manus.space](https://rustudiohub-exjtrozv.manus.space) or GitHub Releases
   — `rustudio-*-arm64-v8a.apk` for most 64-bit phones and tablets
   (`armeabi-v7a` for 32-bit ARM devices, `x86_64` for emulators/Chromebooks).
   Future updates install in-app.
 - **iOS / iPadOS (16+):** download `rustudio-*-ios.ipa` (ad-hoc signed, no JIT
-  required) from [web.rustudio.org/mobile](https://rustudiohub-exjtrozv.manus.space) or
+  required) from [rustudiohub-exjtrozv.manus.space](https://rustudiohub-exjtrozv.manus.space) or
   GitHub Releases and sideload it with SideStore, AltStore, Sideloadly, KSign,
   or Feather.
 - **Web (desktop & mobile browsers):** try it at
-  [web.rustudio.org](https://rustudiohub-exjtrozv.manus.space), or download `rustudio-web.tar.gz`
+  [rustudiohub-exjtrozv.manus.space](https://rustudiohub-exjtrozv.manus.space), or download `rustudio-web.tar.gz`
   and run `./start.sh` to self-host ([docs/WEB.md](docs/WEB.md)).
 
 Uninstalling keeps your projects, settings, sign-in and downloaded content.
@@ -157,9 +157,9 @@ export RUSTUDIO_STUDIO_DIR=~/.var/app/org.vinegarhq.Vinegar/data/vinegar/version
 | Linux ARM64 (Wayland or X11) | Supported (CI-built & packaged) |
 | Windows x86_64 (MSVC) | Supported (tested on Windows 11) |
 | macOS 11+ (Apple Silicon and Intel) | Supported (universal `.app`, tested on Apple Silicon) |
-| Android 9+ (ARM64, ARM32, x86_64) | Supported (native APK via [Releases](https://github.com/rustudio-org/rustudio/releases) & [web.rustudio.org/mobile](https://rustudiohub-exjtrozv.manus.space), in-app updates) |
+| Android 9+ (ARM64, ARM32, x86_64) | Supported (native APK via [Releases](https://github.com/rustudio-org/rustudio/releases) & [rustudiohub-exjtrozv.manus.space](https://rustudiohub-exjtrozv.manus.space), in-app updates) |
 | iOS / iPadOS 16+ | Supported (sideloadable `.ipa`, CI-built, no JIT required) |
-| Web (WASM — WebGPU / WebGL2) | Supported ([web.rustudio.org](https://rustudiohub-exjtrozv.manus.space) & self-hosted; desktop + mobile browsers) |
+| Web (WASM — WebGPU / WebGL2) | Supported ([rustudiohub-exjtrozv.manus.space](https://rustudiohub-exjtrozv.manus.space) & self-hosted; desktop + mobile browsers) |
 
 CI builds and tests on Linux (x86_64 and ARM64), Windows, macOS (Apple Silicon and Intel), iOS, Android, and Web (`wasm32`).
 
@@ -180,13 +180,13 @@ Everything above works signed out. To open your own places or private
 assets, use the account button at the top right and choose **Sign in with
 your browser**, or paste your `.ROBLOSECURITY` cookie. On desktop, rustudio
 keeps the session in your system keyring (the Keychain on macOS); on hosted
-[web.rustudio.org](https://rustudiohub-exjtrozv.manus.space), sign in with `.ROBLOSECURITY`
+[rustudiohub-exjtrozv.manus.space](https://rustudiohub-exjtrozv.manus.space), sign in with `.ROBLOSECURITY`
 (stored locally in browser storage). See [docs/AUTH.md](docs/AUTH.md) and
 [docs/WEB.md](docs/WEB.md).
 
 ## Docs
 
-- [WEB.md](docs/WEB.md): browser build (WASM), self-hosting, and `web.rustudio.org` architecture
+- [WEB.md](docs/WEB.md): browser build (WASM), self-hosting, and `rustudiohub-exjtrozv.manus.space` architecture
 - [DEVELOPING.md](docs/DEVELOPING.md): workspace layout, command-line options and tests
 - [AUTH.md](docs/AUTH.md): Roblox sign-in, session storage, and publishing
 - [ENGINE-GAPS.md](docs/ENGINE-GAPS.md): engine API that's still missing
