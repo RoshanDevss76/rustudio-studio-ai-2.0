@@ -3,6 +3,7 @@ name: Discord release announcement
 on:
   release:
     types: [published]
+  workflow_dispatch:
 
 permissions: {}
 
@@ -15,6 +16,7 @@ jobs:
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           RELEASE_EVENT: ${{ github.event_path }}
+          EVENT_NAME: ${{ github.event_name }}
         run: |
           test -n "$DISCORD_WEBHOOK_URL"
           payload="$(python3 - <<'PY'
@@ -23,7 +25,17 @@ jobs:
           from pathlib import Path
 
           event = json.loads(Path(os.environ["RELEASE_EVENT"]).read_text())
-          release = event["release"]
+          if os.environ["EVENT_NAME"] == "workflow_dispatch":
+              release = {
+                  "name": "Prueba de conexión",
+                  "tag_name": "discord-test",
+                  "body": "El bot Rustudio Releases está conectado correctamente.",
+                  "assets": [],
+                  "html_url": "https://github.com/RoshanDevss76/rustudio-studio-ai-2.0/releases",
+                  "author": {"login": "RoshanDevss76"},
+              }
+          else:
+              release = event["release"]
           name = release.get("name") or release["tag_name"]
           body = release.get("body") or "Nueva versión disponible."
           if len(body) > 1800:
